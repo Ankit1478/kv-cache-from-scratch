@@ -21,15 +21,15 @@ Read one step at a time. Each step builds on the one before. After each step, ch
 8. [Block table](level-2/08-block-table.md) ✅
 9. [Block pool](level-2/09-block-pool.md) ✅
 10. [Prefix caching (reusing boxes)](level-2/10-prefix-caching.md) ✅
-11. KV cache groups *(coming next)*
+11. [KV cache groups](level-2/11-kv-cache-groups.md) ✅
 
-### Level 3: How different models store KV *(coming next)*
+### Level 3: How different models store KV
 
-12. MHA, MQA, GQA (Llama, Qwen)
-13. Sliding window (Gemma, gpt-oss)
-14. MLA (DeepSeek)
-15. Sparse attention + indexer (DeepSeek-V3.2)
-16. Mamba / linear attention: state instead of KV (Qwen3-Next, hybrids)
+12. [MHA, MQA, GQA (Llama, Qwen)](level-3/12-mha-mqa-gqa.md) ✅
+13. [Sliding window (Gemma, gpt-oss)](level-3/13-sliding-window.md) ✅
+14. [MLA (DeepSeek)](level-3/14-mla.md) ✅
+15. [Sparse attention + indexer (DeepSeek-V3.2)](level-3/15-sparse-attention-indexer.md) ✅
+16. [Mamba / linear attention: state instead of KV (Qwen3-Next, hybrids)](level-3/16-mamba-linear-attention.md) ✅
 
 ### Level 4: Scaling it up *(coming next)*
 
@@ -53,5 +53,11 @@ Read one step at a time. Each step builds on the one before. After each step, ch
 | 8 | [level-2/08-block-table.md](level-2/08-block-table.md) |
 | 9 | [level-2/09-block-pool.md](level-2/09-block-pool.md) |
 | 10 | [level-2/10-prefix-caching.md](level-2/10-prefix-caching.md) |
+| 11 | [level-2/11-kv-cache-groups.md](level-2/11-kv-cache-groups.md) |
+| 12 | [level-3/12-mha-mqa-gqa.md](level-3/12-mha-mqa-gqa.md) |
+| 13 | [level-3/13-sliding-window.md](level-3/13-sliding-window.md) |
+| 14 | [level-3/14-mla.md](level-3/14-mla.md) |
+| 15 | [level-3/15-sparse-attention-indexer.md](level-3/15-sparse-attention-indexer.md) |
+| 16 | [level-3/16-mamba-linear-attention.md](level-3/16-mamba-linear-attention.md) |
 
 File and line references (like `vllm/v1/core/block_pool.py:719`) point to the vLLM source code at the time these notes were written. They may move a little in newer versions.

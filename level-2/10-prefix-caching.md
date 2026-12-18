@@ -73,4 +73,4 @@ Less compute also means each request gets its first token faster.
 
 ---
 
-[← Previous: Block pool](09-block-pool.md) | [Home](../README.md) | Next: KV cache groups (coming next)
+[← Previous: Block pool](09-block-pool.md) | [Home](../README.md) | [Next: KV cache groups →](11-kv-cache-groups.md)
